@@ -1,5 +1,9 @@
 ## Available Options
 
-[[Groups]]
-
-[[Fields]]
+[[Groups]]  
+[[Fields]]  
+[[Sections]]  
+[[Entry Types]]  
+[[Sources]]  
+[[Transforms]]  
+[[Globals]]
