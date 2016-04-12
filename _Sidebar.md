@@ -2,4 +2,4 @@
 ### [[Groups]]  
 ### [[Fields]]
 
-[[PlainText]]
+* [[PlainText]]
