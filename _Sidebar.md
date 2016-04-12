@@ -19,3 +19,5 @@
 * [[Table]]  
 * [[Tags]]  
 * [[Users]]  
+### [[Sections]]
+### [[Entry Types]]
