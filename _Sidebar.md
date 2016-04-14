@@ -20,7 +20,6 @@
 * [[Table]]  
 * [[Tags]]  
 * [[Users]]  
-
 **Plugin Support**  
 * [[SuperTable]]  
 * [[FieldNotes]]  
