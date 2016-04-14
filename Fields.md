@@ -19,6 +19,7 @@ The fields section is an array of Objects defining the field settings.
 [[Table]]  
 [[Tags]]  
 [[Users]]  
-**Plugin Support**
-Theoretically any field plugin will work with the generator with the correct syntax. Tested plugins are listed below.
+
+**Plugin Support**  
+Theoretically any field plugin will work with the generator with the correct syntax. Tested plugins are listed below.  
 [[SuperTable]]
