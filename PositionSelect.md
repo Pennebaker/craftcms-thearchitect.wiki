@@ -6,8 +6,8 @@
         "handle": "positionselect", // This line is optional
         "instructions": "This is not a required field.",
         "type": "PositionSelect",
-        // For PlainText typeSettings & everything inside is optional
-        "typeSettings": {
+        // typesettings & everything inside is optional
+        "typesettings": {
             "left": true,
             "center": true,
             "right": true,
