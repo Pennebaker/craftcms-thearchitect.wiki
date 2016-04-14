@@ -20,6 +20,8 @@
 * [[Tags]]  
 * [[Users]]  
 
+* [[SuperTable]]  
+
 ### [[Sections]]
 ### [[Entry Types]]
 ### [[Sources]]  
