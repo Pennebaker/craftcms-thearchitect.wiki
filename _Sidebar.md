@@ -23,7 +23,7 @@
 
 **Plugin Support**  
 * [[SuperTable]]  
-* [[FieldNotes]]
+* [[FieldNotes]]  
 ### [[Sections]]
 ### [[Entry Types]]
 ### [[Sources]]  
