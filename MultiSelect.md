@@ -6,8 +6,8 @@
         "handle": "multiselect", // This line is optional
         "instructions": "This is not a required field.",
         "type": "MultiSelect",
-        // For PlainText typeSettings & everything inside is optional
-        "typeSettings": {
+        // typesettings & everything inside is optional
+        "typesettings": {
             "options": [
                 {
                     "label": "Red",
