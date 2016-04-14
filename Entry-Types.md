@@ -12,7 +12,7 @@
                 "Excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
                 "Body"
             ],
-            "Meta Data": [ // This can be any string it will be the title of tab 2
+            "Meta Data": [ // This can be any string. It will be the title of tab 2
                 "SEO Title",
                 "SEO Description",
                 "OpenGraph Title",
@@ -35,11 +35,11 @@
         "handle": "page",
         "titleLabel": "CMS Title",
         "fieldLayout": {
-            "News Content": [ // This can be any string it will be the title of tab 1
+            "News Content": [ // This can be any string. It will be the title of tab 1
                 "Excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
                 "Body"
             ],
-            "Meta Data": [ // This can be any string it will be the title of tab 2
+            "Meta Data": [ // This can be any string. It will be the title of tab 2
                 "SEO Title",
                 "SEO Description",
                 "OpenGraph Title",
