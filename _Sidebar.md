@@ -19,7 +19,7 @@
 * [[Table]]  
 * [[Tags]]  
 * [[Users]]  
-* Plugin Support  
+* **Plugin Support**  
 * [[SuperTable]]  
 
 ### [[Sections]]
