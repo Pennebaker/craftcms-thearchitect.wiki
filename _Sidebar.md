@@ -19,7 +19,6 @@
 * [[Table]]  
 * [[Tags]]
 * [[Users]]
-
 * [[SuperTable]]  
 
 ### [[Sections]]
