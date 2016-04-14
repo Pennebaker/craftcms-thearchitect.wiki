@@ -17,8 +17,9 @@
 * [[RadioButtons]]  
 * [[RichText]]  
 * [[Table]]  
-* [[Tags]]
-* [[Users]]
+* [[Tags]]  
+* [[Users]]  
+* Plugin Support  
 * [[SuperTable]]  
 
 ### [[Sections]]
