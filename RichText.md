@@ -6,8 +6,8 @@
         "handle": "richtext", // This line is optional
         "instructions": "This is not a required field.",
         "type": "RichText",
-        // For PlainText typeSettings & everything inside is optional
-        "typeSettings": {
+        // typesettings & everything inside is optional
+        "typesettings": {
             "configFile": "Standard.json", // Can be blank or the file name of the redactor config you want to use
             "cleanupHtml": true,
             "purifyHtml": false,
