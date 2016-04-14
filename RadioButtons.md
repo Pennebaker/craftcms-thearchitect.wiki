@@ -6,8 +6,8 @@
         "handle": "radioButtons", // This line is optional
         "instructions": "This is not a required field.",
         "type": "RadioButtons",
-        // For PlainText typeSettings & everything inside is optional
-        "typeSettings": {
+        // typesettings & everything inside is optional
+        "typesettings": {
             "options": [
                 {
                     "label": "Red",
