@@ -6,7 +6,7 @@
         "handle": "assets", // This line is optional
         "instructions": "This is not a required field.",
         "type": "Assets",
-        // For PlainText typesettings & everything inside is optional
+        // For Assets typesettings & everything inside is optional
         "typesettings": {
             "useSingleFolder": false,
             "sources": [], // Needs to be specified after generated.
