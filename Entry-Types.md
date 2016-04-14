@@ -5,6 +5,7 @@
         "hasTitleField": true,
         "titleLabel": "Title", // If hasTitleField
         "titleFormat": "{section.name|raw}", // If not hasTitleField
+        "name": "Page",
         "handle": "page",
         "titleLabel": "CMS Title",
         "fieldLayout": {
@@ -32,6 +33,7 @@
         "hasTitleField": true,
         "titleLabel": "Title", // If hasTitleField
         "titleFormat": "{section.name|raw}", // If not hasTitleField
+        "name": "Page",
         "handle": "page",
         "titleLabel": "CMS Title",
         "fieldLayout": {
