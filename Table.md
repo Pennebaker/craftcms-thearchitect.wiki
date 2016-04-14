@@ -6,8 +6,8 @@
         "handle": "table", // This line is optional
         "instructions": "This is not a required field.",
         "type": "Table",
-        // For PlainText typeSettings & everything inside is optional
-        "typeSettings": {
+        // typesettings & everything inside is optional
+        "typesettings": {
             "columns": {
                 "col1": {
                     "heading": "Column 1",
