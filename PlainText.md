@@ -6,8 +6,8 @@
         "handle": "plainText", // This line is optional
         "instructions": "This is not a required field.",
         "type": "PlainText",
-        // For PlainText typeSettings & everything inside is optional
-        "typeSettings": {
+        // typesettings & everything inside is optional
+        "typesettings": {
             "placeholder": "",
             "maxLength": 30,
             "multiline": false // Allow line breaks
