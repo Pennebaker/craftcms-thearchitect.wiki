@@ -17,8 +17,8 @@
 * [[RadioButtons]]  
 * [[RichText]]  
 * [[Table]]  
-* [[Tags]]  
-* [[Users]]  
+* [[Tags]]
+* [[Users]]
 
 * [[SuperTable]]  
 
