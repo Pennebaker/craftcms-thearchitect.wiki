@@ -6,8 +6,8 @@
         "handle": "matrix", // This line is optional
         "instructions": "This is not a required field.",
         "type": "Matrix",
-        // For PlainText typeSettings & everything inside is optional
-        "typeSettings": {
+        // typesettings & everything inside is optional
+        "typesettings": {
             "maxBlocks": 9,
             "blockTypes": {
                 "new1": { // To store the info correctly this must be named using the string "new#" not using duplicates with other blockTypes
