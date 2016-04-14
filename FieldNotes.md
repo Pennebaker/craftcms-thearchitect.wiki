@@ -1,4 +1,4 @@
-Field notes are used to add "note fields" to your entries. Are very useful for Matrix blocks that represent widgets/un-editable content.
+[FieldNotes](https://bitbucket.org/michaelrog/craftfieldnotes) is used to add "note fields" to your entries. They are very useful for Matrix blocks that represent widgets/un-editable content.
 
 ```
 {
