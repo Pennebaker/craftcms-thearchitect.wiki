@@ -1,6 +1,7 @@
 ### [[Home]]  
 ### [[Groups]]  
 ### [[Fields]]  
+**Native Fields**  
 * [[Assets]]  
 * [[Categories]]  
 * [[Checkboxes]]  
@@ -19,9 +20,10 @@
 * [[Table]]  
 * [[Tags]]  
 * [[Users]]  
+
 **Plugin Support**  
 * [[SuperTable]]  
-
+* [[FieldNotes]]
 ### [[Sections]]
 ### [[Entry Types]]
 ### [[Sources]]  
