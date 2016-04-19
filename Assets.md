@@ -12,6 +12,10 @@
             "sources": [], // Needs to be specified after generated.
             "defaultUploadLocationSource": "path/to/subfolder",
             "restrictFiles": false,
+            "allowedKinds": [
+                "image",
+                "PDF"
+            ],
             "limit": 3,
             "viewMode": "list", // or "large"
             "selectionLabel": "Add an asset"
