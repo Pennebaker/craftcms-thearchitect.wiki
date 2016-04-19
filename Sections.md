@@ -5,9 +5,9 @@
         "handle": "singlePage",
         "type": "single",
         "enableVersioning": true,
-        "typeSettings": {
+        "typesettings": {
             "homepage": true,
-            "urlFormat": "single-page", // only needed if not "homepage"
+            "urlFormat": "single-page",
             "template": "single-page"
         }
     },
@@ -16,7 +16,7 @@
         "handle": "channelPage",
         "type": "channel",
         "enableVersioning": true,
-        "typeSettings": {
+        "typesettings": {
             "hasUrls": true,
             "urlFormat": "channel-page/{slug}", // only needed if "hasUrls"
             "template": "channel-page/_entry" // only needed if "hasUrls"
@@ -27,7 +27,7 @@
         "handle": "structurePage",
         "type": "channel",
         "enableVersioning": false,
-        "typeSettings": {
+        "typesettings": {
             "hasUrls": true,
             "urlFormat": "structure-page/{slug}", // only needed if "hasUrls"
             "nestedUrlFormat": "{parent.uri}/{slug}", // only needed if "hasUrls"
