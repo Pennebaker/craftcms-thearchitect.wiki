@@ -16,19 +16,16 @@ SuperTable requires a little extra structure to function, but can be used to con
               "new1": {
                 "name": "Row 1",
                 "handle": "row1",
-                "instructions": "This is not a required field.",
                 "type": "PlainText"
               },
               "new2": {
                 "name": "Row 2",
                 "handle": "row2",
-                "instructions": "This is not a required field.",
                 "type": "RichText"
               },
               "new3": {
                 "name": "Row 3",
                 "handle": "row3",
-                "instructions": "This is not a required field.",
                 "type": "Assets",
                 "typesettings": {
                   "limit": 1,
@@ -38,7 +35,6 @@ SuperTable requires a little extra structure to function, but can be used to con
               "new4": {
                 "name": "Row 3",
                 "handle": "row3",
-                "instructions": "This is not a required field.",
                 "type": "Entries",
                 "typesettings": {
                   "limit": 1,
