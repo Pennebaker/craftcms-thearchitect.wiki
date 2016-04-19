@@ -33,8 +33,8 @@ SuperTable requires a little extra structure to function, but can be used to con
                 }
               },
               "new4": {
-                "name": "Row 3",
-                "handle": "row3",
+                "name": "Row 4",
+                "handle": "row4",
                 "type": "Entries",
                 "typesettings": {
                   "limit": 1,
