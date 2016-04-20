@@ -1,4 +1,4 @@
-## Available Options
+## Configuring the plugin
 
 [[Groups]]  
 [[Fields]]  
@@ -7,3 +7,6 @@
 [[Sources]]  
 [[Transforms]]  
 [[Globals]]
+
+## Model Library
+[[Block Examples]]
