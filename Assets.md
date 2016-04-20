@@ -1,6 +1,6 @@
 ```
 {
-    "sources": [{
+    "fields": [{
         "group": "Default",
         "name": "Assets",
         "handle": "assets", // This line is optional
