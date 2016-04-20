@@ -1,6 +1,6 @@
 ```
 {
-    "fields": [{
+    "sources": [{
         "group": "Default",
         "name": "Assets",
         "handle": "assets", // This line is optional
@@ -11,7 +11,7 @@
             "useSingleFolder": false,
             "sources": [], // Needs to be specified after generated.
             "defaultUploadLocationSource": "path/to/subfolder",
-            "restrictFiles": false,
+            "restrictFiles": true,
             "allowedKinds": [
                 "image",
                 "PDF"
