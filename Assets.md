@@ -10,7 +10,8 @@
         "typesettings": {
             "useSingleFolder": false,
             "sources": [], // Needs to be specified after generated.
-            "defaultUploadLocationSource": "path/to/subfolder",
+            "defaultUploadLocationSource": "1", // Asset Source ID Probably change after field creation unless you know it.
+            "defaultUploadLocationSubpath": "path/to/subfolder",
             "restrictFiles": true,
             "allowedKinds": [
                 "image",
