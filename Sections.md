@@ -25,7 +25,7 @@
     {
         "name": "Structure Page",
         "handle": "structurePage",
-        "type": "channel",
+        "type": "structure",
         "enableVersioning": false,
         "typesettings": {
             "hasUrls": true,
