@@ -1,4 +1,4 @@
-SuperTable requires a little extra structure to function, but can be used to configure the SuperTable in both a field and as a field in a Matrix block.
+[SuperTable](https://github.com/engram-design/SuperTable) requires a little extra structure to function, but can be used to configure the [SuperTable](https://github.com/engram-design/SuperTable) in both a field and as a field in a Matrix block.
 
 ```
 {
