@@ -16,17 +16,23 @@
               "new1": {
                 "name": "Row 1",
                 "handle": "row1",
-                "type": "PlainText"
+                "type": "PlainText",
+                "required": false,
+                "width": ""
               },
               "new2": {
                 "name": "Row 2",
                 "handle": "row2",
-                "type": "RichText"
+                "type": "RichText",
+                "required": false,
+                "width": ""
               },
               "new3": {
                 "name": "Row 3",
                 "handle": "row3",
                 "type": "Assets",
+                "required": false,
+                "width": "",
                 "typesettings": {
                   "limit": 1,
                   "selectionLabel": "Select an Image"
@@ -36,6 +42,8 @@
                 "name": "Row 4",
                 "handle": "row4",
                 "type": "Entries",
+                "required": false,
+                "width": "",
                 "typesettings": {
                   "limit": 1,
                   "selectionLabel": "Select an entry"
