@@ -8,7 +8,7 @@ SuperTable requires a little extra structure to function, but can be used to con
       "handle": "superTable",
       "instructions": "This is not a required field.",
       "type": "SuperTable",
-      "typeSettings": {
+      "typeSettings": { // NOTE the capital S for Settings this is because of the SuperTable plugin using the camel case for their typeSettings.
         "maxRows": 3,
         "blockTypes": {
           "new": { // SuperTable requires this object to configure properly.
