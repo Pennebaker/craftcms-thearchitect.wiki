@@ -8,7 +8,7 @@
       "handle": "superTable",
       "instructions": "This is not a required field.",
       "type": "SuperTable",
-      "typeSettings": { // NOTE the capital S for Settings
+      "typesettings": {
         "maxRows": 3,
         "blockTypes": {
           "new": { // SuperTable requires this object to configure properly.
