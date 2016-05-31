@@ -4,6 +4,7 @@
 {
   "fields": [
     {
+      "group": "Default",
       "name": "SuperTable",
       "handle": "superTable",
       "instructions": "This is not a required field.",
