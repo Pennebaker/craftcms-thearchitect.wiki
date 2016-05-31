@@ -8,7 +8,7 @@
         "type": "Entries",
         // typesettings & everything inside is optional
         "typesettings": {
-            "sources": ["section:1","singles"], // Needs to be specified after generated. Unless you know the entry ID number. To select Singles use the string "singles".
+            "sources": ["singles"], // Use the handle of the Entry or leave blank for all. To select Singles use the string "singles".
             "limit": 3,
             "selectionLabel": "Add an entry"
         }
