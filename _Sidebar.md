@@ -24,6 +24,7 @@
 **Plugin Support**  
 * [[SuperTable]]  
 * [[FieldNotes]]  
+* [[Neo]]  
 
 ### [[Sections]]
 ### [[Entry Types]]
