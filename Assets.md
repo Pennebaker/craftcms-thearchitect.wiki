@@ -9,7 +9,7 @@
         // typesettings & everything inside is optional
         "typesettings": {
             "useSingleFolder": false,
-            "sources": [], // Needs to be specified after generated.
+            "sources": [], // Use the handle of the AssetSource or leave blank for all.
             "defaultUploadLocationSource": "1", // Asset Source ID change after field creation unless you know it.
             "defaultUploadLocationSubpath": "path/to/subfolder",
             "restrictFiles": true,
