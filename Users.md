@@ -8,7 +8,7 @@
         "type": "Users",
         // typesettings & everything inside is optional
         "typesettings": {
-            "sources": ["admins", "group:1"], // Needs to be specified after generated. Unless you know the group ID number. To select Admins use the string "admins".
+            "sources": ["admins"], // Use the handle of the UserGroup or leave blank for all. To select Admins use the string "admins".
             "selectionLabel": "Add a user"
         }
     }]
