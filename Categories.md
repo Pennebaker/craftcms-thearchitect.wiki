@@ -9,7 +9,7 @@
         // typesettings & everything inside is optional
         "typesettings": {
             "useSingleFolder": false,
-            "source": "group:1", // Needs to be specified after generated. Unless you know the group ID number
+            "source": "", // Use the handle of the CategoryGroup
             "limit": 3,
             "selectionLabel": "Add a category"
         }
