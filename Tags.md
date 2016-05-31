@@ -8,7 +8,7 @@
         "type": "Tags",
         // typesettings & everything inside is optional
         "typesettings": {
-            "source": "taggroup:1", // Needs to be specified after generated. Unless you know the tag ID number.
+            "source": "", // Use the handle of the TagGroup.
             "selectionLabel": "Add a tag"
         }
     }]
