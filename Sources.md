@@ -10,11 +10,14 @@
         },
         "fieldLayout": {
             "Properties": [ // Can be named anything this is the Tab Title
-                // Use field names below to specify what fields go in this tab
-                "Alt Text",
-                "Caption"
+                // Use field handles below to specify what fields go in this tab
+                "altText",
+                "caption"
             ]
-        }
+        },
+        "requiredFields": [ // Only support in versions higher than 1.0.2
+            "altText"
+        ]
     }, {
         "name": "Media",
         "handle": "media",
@@ -34,7 +37,10 @@
                 "Alt Text",
                 "Caption"
             ]
-        }
+        },
+        "requiredFields": [ // Only support in versions higher than 1.0.2
+            "altText"
+        ]
     }, {
         "name": "Media",
         "handle": "media",
@@ -53,7 +59,10 @@
                 "Alt Text",
                 "Caption"
             ]
-        }
+        },
+        "requiredFields": [ // Only support in versions higher than 1.0.2
+            "altText"
+        ]
     }]
 }
 ```
