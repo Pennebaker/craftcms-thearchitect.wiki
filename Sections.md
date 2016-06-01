@@ -6,7 +6,7 @@
         "type": "single",
         "enableVersioning": true,
         "typesettings": {
-            "urlFormat": "__home__",
+            "urlFormat": "__home__", // "__home__" string designates homepage
             "template": "home-page"
         }
     },
