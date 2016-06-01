@@ -7,7 +7,6 @@
         "titleFormat": "{section.name|raw}", // If not hasTitleField
         "name": "Page",
         "handle": "page",
-        "titleLabel": "CMS Title",
         "fieldLayout": {
             "News Content": [ // This can be any string. It will be the title of tab 1
                 "Excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
@@ -34,7 +33,6 @@
         "titleFormat": "{section.name|raw}", // If not hasTitleField
         "name": "Page",
         "handle": "page",
-        "titleLabel": "CMS Title",
         "fieldLayout": {
             "News Content": [ // This can be any string. It will be the title of tab 1
                 "Excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
