@@ -22,4 +22,6 @@ The fields section is an array of Objects defining the field settings.
 
 **Plugin Support**  
 Theoretically any field plugin will work with the generator with the correct syntax. Tested plugins are listed below.  
-[[SuperTable]]
+[[SuperTable]]  
+[[FieldNotes]]  
+[[Neo]]  
