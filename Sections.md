@@ -1,12 +1,22 @@
 ```
 {
     "sections": [{
+        "name": "Home Page",
+        "handle": "homePage",
+        "type": "single",
+        "enableVersioning": true,
+        "typesettings": {
+            "urlFormat": "__home__",
+            "template": "home-page"
+        }
+    },
+    {
         "name": "Single Page",
         "handle": "singlePage",
         "type": "single",
         "enableVersioning": true,
         "typesettings": {
-            "urlFormat": "__home__",
+            "urlFormat": "single-page",
             "template": "single-page"
         }
     },
