@@ -47,9 +47,10 @@
                 "openGraphURL"
             ]
         },
-        "requiredFields": {
-            // This part is not currently supported by the plugin
-        }
+        "requiredFields": [ // Only support in versions higher than 1.0.2
+            "seoTitle",
+            "seoDescription"
+        ]
     }]
 }
 ```
