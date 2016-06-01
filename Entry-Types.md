@@ -1,7 +1,7 @@
 ```
 {
     "entryTypes": [{
-        "sectionName": "Single Page",
+        "sectionHandle": "singlePage", // use "sectionName" if using version 1.0.2 or below
         "hasTitleField": true,
         "titleLabel": "Title", // If hasTitleField
         "titleFormat": "{section.name|raw}", // If not hasTitleField
@@ -9,16 +9,16 @@
         "handle": "page",
         "fieldLayout": {
             "News Content": [ // This can be any string. It will be the title of tab 1
-                "Excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
-                "Body"
+                "excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
+                "body"
             ],
             "Meta Data": [ // This can be any string. It will be the title of tab 2
-                "SEO Title",
-                "SEO Description",
-                "OpenGraph Title",
-                "OpenGraph Description",
-                "OpenGraph Image",
-                "OpenGraph URL"
+                "seoTitle",
+                "seoDescription",
+                "openGraphTitle",
+                "openGraphDescription",
+                "openGraphImage",
+                "openGraphURL"
             ]
         },
         "requiredFields": {
@@ -27,7 +27,7 @@
     },
     {
         // The Channel markup is the same as the Structure markup
-        "sectionName": "Channel Page",
+        "sectionHandle": "channelPagePage", // use "sectionName" if using version 1.0.2 or below
         "hasTitleField": true,
         "titleLabel": "Title", // If hasTitleField
         "titleFormat": "{section.name|raw}", // If not hasTitleField
@@ -35,16 +35,16 @@
         "handle": "page",
         "fieldLayout": {
             "News Content": [ // This can be any string. It will be the title of tab 1
-                "Excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
-                "Body"
+                "excerpt", // Use the name of the Field you want to use. However this also assumes you are using unique field names
+                "body"
             ],
             "Meta Data": [ // This can be any string. It will be the title of tab 2
-                "SEO Title",
-                "SEO Description",
-                "OpenGraph Title",
-                "OpenGraph Description",
-                "OpenGraph Image",
-                "OpenGraph URL"
+                "seoTitle",
+                "seoDescription",
+                "openGraphTitle",
+                "openGraphDescription",
+                "openGraphImage",
+                "openGraphURL"
             ]
         },
         "requiredFields": {
