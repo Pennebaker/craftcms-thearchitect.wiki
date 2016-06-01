@@ -6,8 +6,7 @@
         "type": "single",
         "enableVersioning": true,
         "typesettings": {
-            "homepage": true,
-            "urlFormat": "single-page",
+            "urlFormat": "__home__",
             "template": "single-page"
         }
     },
