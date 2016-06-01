@@ -1,3 +1,5 @@
+[Neo](https://github.com/benjamminf/craft-neo) is a Craft CMS field type that builds upon the concept of the Matrix field type with a number of very useful features. Neo has been carefully crafted (pun intended) to ensure it matches the look and feel of Craft.
+
 ```
 {
     "fields": [{
