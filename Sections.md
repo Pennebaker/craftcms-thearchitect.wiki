@@ -16,7 +16,7 @@
         "type": "single",
         "enableVersioning": true,
         "typesettings": {
-            "urlFormat": "single-page",
+            "urlFormat": "{slug}",
             "template": "single-page"
         }
     },
