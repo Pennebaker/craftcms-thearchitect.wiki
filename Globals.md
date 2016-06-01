@@ -7,7 +7,10 @@
                 "productImage",
                 "longDescription"
             ]
-        }
+        },
+        "requiredFields": [ // Only support in versions higher than 1.0.2
+            "productImage"
+        ]
     }]
 }
 ```
