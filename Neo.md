@@ -20,13 +20,13 @@
                     "topLevel": "1",
                     "fieldLayout": {
                         "Tab 1": [
-                            "assets",
-                            "categories"
+                            "handleOne",
+                            "handleTwo"
                         ],
                         "Tab 2": [
-                            "matrix",
-                            "plainText",
-                            "richtext"
+                            "handleThree",
+                            "handleFour",
+                            "handleFive"
                         ]
                     }
                 },
@@ -39,10 +39,10 @@
                     "topLevel": "",
                     "fieldLayout": {
                         "Tab 1": [
-                            "assets",
-                            "categories",
-                            "plainText",
-                            "richtext"
+                            "handleOne",
+                            "handleSix",
+                            "handleEight",
+                            "handleTwo"
                         ]
                     }
                 }
