@@ -1,3 +1,5 @@
+Locale support starts in versions greater than v1.0.2
+
 ```
 {
     "sections": [{
