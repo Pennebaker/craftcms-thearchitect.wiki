@@ -1,3 +1,5 @@
+Amazon S3, Google Cloud Storage and Rackspace Cloud Files must be valid for import to work.
+
 ```
 {
     "sources": [{
@@ -23,11 +25,11 @@
         "handle": "media",
         "type": "S3", // or "GoogleCloud"
         "settings": {
-            "keyId": "",
-            "secret": "",
-            "bucket": "",
+            "keyId": "__ACCESS_KEY_ID__",
+            "secret": "__SECRET_ACCESS_KEY__",
+            "bucket": "__BUCKET__",
             "subfolder": "",
-            "urlPrefix": "",
+            "urlPrefix": "__URL_PREFIX__",
             "expiresAmount": "",
             "expiresPeriod": "seconds" // or "minutes" or "hours" or "days" or "month" or "years"
         },
@@ -46,12 +48,12 @@
         "handle": "media",
         "type": "Rackspace",
         "settings": {
-            "username": "",
-            "apiKey": "",
-            "region": "",
-            "container": "",
+            "username": "__USERNAME__",
+            "apiKey": "__API_KEY__",
+            "region": "__REGION__",
+            "container": "__CONTAINER__",
             "subfolder": "",
-            "urlPrefix": ""
+            "urlPrefix": "__URL_PREFIX__"
         },
         "fieldLayout": {
             "Properties": [ // Can be named anything this is the Tab Title
