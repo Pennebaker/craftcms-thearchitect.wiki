@@ -16,8 +16,13 @@
         "type": "single",
         "enableVersioning": true,
         "typesettings": {
-            "urlFormat": "{slug}",
-            "template": "single-page"
+            "urlFormat": "{slug}", // Set to primary locale id when not nested in locale id object
+            "defaultLocaleStatus": false, // True if omitted. Do not use in single locale Environment
+            "template": "single-page",
+            "fr": {
+                "defaultLocaleStatus": false, // True if omitted
+                "urlFormat": "fr-structure-page\/{slug}"
+            }
         }
     },
     {
@@ -27,8 +32,11 @@
         "enableVersioning": true,
         "typesettings": {
             "hasUrls": true,
-            "urlFormat": "channel-page/{slug}", // only needed if "hasUrls"
-            "template": "channel-page/_entry" // only needed if "hasUrls"
+            "urlFormat": "channel-page/{slug}", // only needed if "hasUrls". Set to primary locale id when not nested in locale id object
+            "template": "channel-page/_entry", // only needed if "hasUrls"
+            "fr": {
+                "urlFormat": "fr-channel-page/{slug}"
+            }
         }
     },
     {
@@ -38,10 +46,14 @@
         "enableVersioning": false,
         "typesettings": {
             "hasUrls": true,
-            "urlFormat": "structure-page/{slug}", // only needed if "hasUrls"
-            "nestedUrlFormat": "{parent.uri}/{slug}", // only needed if "hasUrls"
+            "urlFormat": "structure-page/{slug}", // only needed if "hasUrls". Set to primary locale id when not nested in locale id object
+            "nestedUrlFormat": "{parent.uri}/{slug}", // only needed if "hasUrls". Set to primary locale id when not nested in locale id object
             "template": "structure-page/_entry", // only needed if "hasUrls"
-            "maxLevels": 2
+            "maxLevels": 2,
+            "fr": {
+                "urlFormat": "fr-structure-page/{slug}",
+                "nestedUrlFormat": "{parent.uri}/{slug}"
+            }
         }
     }]
 }
