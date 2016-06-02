@@ -1,4 +1,4 @@
-Locale support starts in versions greater than v1.0.2
+Locale support is versions above v1.0.2
 
 ```
 {
