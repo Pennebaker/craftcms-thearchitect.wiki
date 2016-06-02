@@ -1,8 +1,8 @@
 ```
 {
     "transforms": [{
-        "name": "Thumbnail 2",
-        "handle": "thumbnail2",
+        "name": "Thumbnail",
+        "handle": "thumbnail",
         "mode": "crop", // crop,fit,stretch
         "position": "center-center", // top-left,top-center,top-right,center-left,center-center,center-right,bottom-left,bottom-center,bottom-right
         "width": 60,
