@@ -13,7 +13,7 @@ Since the Neo field is referencing other fields it should be at the bottom of yo
         "typesettings": {
             "maxBlocks": 3,
             "groups": {
-                // The order of these 2 fields need to line up so Group A will match with sortOrder 2 and Group B with 4
+                // The order of these are important. Group A will match with sortOrder 2 and Group B with 4
                 "name": [
                     "Group A",
                     "Group B"
