@@ -12,6 +12,17 @@ Since the Neo field is referencing other fields it should be at the bottom of yo
         "type": "Neo",
         "typesettings": {
             "maxBlocks": 3,
+            "groups": {
+                // The order of these 2 fields need to line up so Group A will match with sortOrder 2 and Group B with 4
+                "name": [
+                    "Group A",
+                    "Group B"
+                ],
+                "sortOrder": [
+                    2,
+                    4
+                ]
+            },
             "blockTypes": {
                 "new0": {
                     "sortOrder": "1",
@@ -33,7 +44,7 @@ Since the Neo field is referencing other fields it should be at the bottom of yo
                     }
                 },
                 "new1": {
-                    "sortOrder": "1",
+                    "sortOrder": "3",
                     "name": "Block B",
                     "handle": "blockB",
                     "maxBlocks": "",
