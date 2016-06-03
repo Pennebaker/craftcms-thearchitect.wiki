@@ -27,7 +27,7 @@
     },
     {
         // The Channel markup is the same as the Structure markup
-        "sectionHandle": "channelPagePage", // use "sectionName" if using version 1.0.2 or below
+        "sectionHandle": "channelPage", // use "sectionName" if using version 1.0.2 or below
         "hasTitleField": true,
         "titleLabel": "Title", // If hasTitleField
         "titleFormat": "{section.name|raw}", // If not hasTitleField
