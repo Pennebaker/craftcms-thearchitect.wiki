@@ -25,7 +25,7 @@
 * [[SuperTable]]  
 * [[FieldNotes]]  
 * [[Neo]]  
-* [[LinkIt]]
+* [[FruitLinkIt]]
 
 ### [[Sections]]
 ### [[Entry Types]]
