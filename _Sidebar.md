@@ -25,6 +25,7 @@
 * [[SuperTable]]  
 * [[FieldNotes]]  
 * [[Neo]]  
+* [[LinkIt]]
 
 ### [[Sections]]
 ### [[Entry Types]]
