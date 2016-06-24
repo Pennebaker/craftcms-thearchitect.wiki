@@ -27,7 +27,7 @@
 * [[Neo]]  
 * [[FruitLinkIt]]  
 * [[Reasons]]  
-* [[ReLabel]]  
+* [[Relabel]]  
 
 ### [[Sections]]
 ### [[Entry Types]]
