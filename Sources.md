@@ -8,7 +8,8 @@ Amazon S3, Google Cloud Storage and Rackspace Cloud Files must be valid for impo
         "type": "Local",
         "settings": {
             "path": "media",
-            "url": "/media"
+            "url": "/media",
+            "publicURLs": true
         },
         "fieldLayout": {
             "Properties": [ // Can be named anything this is the Tab Title
