@@ -8,12 +8,14 @@
         "type": "PositionSelect",
         // typesettings & everything inside is optional
         "typesettings": {
-            "left": true,
-            "center": true,
-            "right": true,
-            "full": true,
-            "drop-left": false,
-            "drop-right": false
+            "options": {
+                "left": true,
+                "center": true,
+                "right": true,
+                "full": true,
+                "drop-left": false,
+                "drop-right": false
+            }
         }
     }]
 }
