@@ -13,7 +13,7 @@
                 "center": true,
                 "right": true,
                 "full": true,
-                "drop-left": false,
+                "drop-left": false, // false options can be left out
                 "drop-right": false
             }
         }
