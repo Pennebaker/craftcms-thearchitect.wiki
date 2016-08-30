@@ -31,6 +31,6 @@
 
 ### [[Sections]]
 ### [[Entry Types]]
-### [[Sources]]  
+### [[Asset Sources]]  
 ### [[Transforms]]  
 ### [[Globals]]
