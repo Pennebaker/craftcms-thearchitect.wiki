@@ -28,6 +28,7 @@
 * [[FruitLinkIt]]  
 * [[Reasons]]  
 * [[Relabel]]  
+* [[SEOMatic]]
 
 ### [[Sections]]
 ### [[Entry Types]]
