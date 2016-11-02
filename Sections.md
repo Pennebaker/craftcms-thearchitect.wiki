@@ -1,4 +1,4 @@
-Locale support only in versions higher than v1.0.2
+Locale support only in versions higher than v1.0.2 . Locale support was changed/fixed in v1.5.3.1 . In v1.5.5 the no urls example below is available to use fixing section import when hasUrls is set to false.
 
 ```
 {
