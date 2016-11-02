@@ -57,6 +57,20 @@ Locale support only in versions higher than v1.0.2
                 "nestedUrlFormat": "{parent.uri}/{slug}"
             }
         }
+    },
+    {
+        "name": "No Urls",
+            "handle": "noUrls",
+            "type": "structure",
+            "enableVersioning": 1,
+            "typesettings": {
+                "hasUrls": false,
+                "template": "no-urls",
+                "locales": {
+                    "en_us": 1, // en_us is enabled by default
+                    "fr": 0 // fr is disabled by default
+                }
+            }
     }]
 }
 ```
