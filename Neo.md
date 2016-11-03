@@ -30,7 +30,7 @@ Since the Neo field is referencing other fields it should be at the bottom of yo
                     "handle": "blockA",
                     "maxBlocks": "",
                     "childBlocks": ["blockB"],
-                    "maxChildBlocks": 5, // Required if no maxChildBlock use empty String. Affects v1.5.5.1 and later
+                    "maxChildBlocks": 5, // Required if no maxChildBlock use empty String. Affects v1.5.5.1 and later. Not required in v1.5.5.2 and later
                     "topLevel": "1",
                     "fieldLayout": {
                         "Tab 1": [
@@ -50,7 +50,7 @@ Since the Neo field is referencing other fields it should be at the bottom of yo
                     "handle": "blockB",
                     "maxBlocks": "",
                     "childBlocks": [],
-                    "maxChildBlocks": "", // Required if no maxChildBlock use empty String. Affects v1.5.5.1 and later
+                    "maxChildBlocks": "", // Required if no maxChildBlock use empty String. Affects v1.5.5.1 and later. Not required in v1.5.5.2 and later
                     "topLevel": "",
                     "fieldLayout": {
                         "Tab 1": [
